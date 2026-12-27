@@ -1,19 +1,19 @@
 #EXTM3U
 
-#EXTINF:-1 group-title="Kurdish Kurmanji",Kurdish Channels
+#EXTINF:-1 group-title="KURDISH KURMANJI",Kurdish Channels
 https://iptv-org.github.io/iptv/languages/kur.m3u
 
-#EXTINF:-1 group-title="Arabic",Arabic Channels
+#EXTINF:-1 group-title="ARABIC",Arabic Channels
 https://iptv-org.github.io/iptv/languages/ara.m3u
 
-#EXTINF:-1 group-title="International",World Channels
+#EXTINF:-1 group-title="INTERNATIONAL",International Channels
 https://iptv-org.github.io/iptv/regions/ww.m3u
 
-#EXTINF:-1 group-title="Sports",Sports Channels
+#EXTINF:-1 group-title="SPORTS",Sports Channels
 https://iptv-org.github.io/iptv/categories/sports.m3u
 
-#EXTINF:-1 group-title="Movies",Movies Channels
+#EXTINF:-1 group-title="MOVIES",Movies Channels
 https://iptv-org.github.io/iptv/categories/movies.m3u
 
-#EXTINF:-1 group-title="Series",Series Channels
+#EXTINF:-1 group-title="SERIES",Series Channels
 https://iptv-org.github.io/iptv/categories/series.m3u
